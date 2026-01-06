@@ -34,18 +34,11 @@ export default function Navbar() {
           Projects
         </a>
       </li>
-      <li>
-        <a
-          href="#services"
-          className="hover:text-blue-500 dark:hover:text-blue-400 transition-colors duration-300"
-          onClick={() => setIsOpen(false)}
-        >
-          Services
-        </a>
-      </li>
+      
+      
       <li className="px-2 py-4 text-blue-500 dark:text-blue-400 border border-blue-500 dark:border-blue-400 rounded-2xl hover:bg-blue-500 dark:hover:bg-blue-600 hover:text-white transition-colors duration-300">
         <a
-          href="https://wa.me/2349168301327?text=Hello,%20I%20am%20interested%20in%20your%20services"
+          href="https://wa.me/34610041790"
           className="flex justify-center items-center gap-2"
           target="_blank"
           rel="noreferrer"
@@ -66,8 +59,7 @@ export default function Navbar() {
           
         >
           <h1 className="flex items-center gap-2 text-gray-900 dark:text-white">
-            <FaCode className="text-blue-500 hover:animate-spin cursor-pointer" />{" "}
-            Inowei
+            Youssef Ben Osman
           </h1>
         </div>
 

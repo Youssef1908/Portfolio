@@ -11,15 +11,14 @@ export default function Hero() {
         <div className="md:h-full mx-auto flex flex-col md:flex-row items-center py-10 px-6 md:gap-10 gap-0 md:justify-between justify-center bg-gray-100 dark:bg-gray-800">
         {/* Hero Content */}
       <div className=" text-left max-w-2xl animate-fade-in">
-        <h1 className="text-5xl font-bold text-gray-900 dark:text-white transition-all duration-300 animate-slide-in-left">Hi, <span className="text-blue-500 dark:text-blue-400" style={{ fontFamily: "Libre Baskerville" }}>I'm Inowei</span></h1>
-        <h2 className="text-3xl font-bold text-gray-800 dark:text-gray-200 transition-all duration-300 animate-slide-in-left" style={{fontFamily: "Merriweather Sans"}}>A Frontend Developer</h2>
-        <p className="text-lg text-gray-600 dark:text-gray-300 transition-all duration-300 animate-slide-in-left" style={{fontFamily: "Merriweather Sans"}}>I build exceptional and accessible digital experiences for the web. Focused on creating responsive, user-friendly interfaces.</p>
+        <h1 className="text-5xl font-bold text-gray-900 dark:text-white transition-all duration-300 animate-slide-in-left">Hi, <span className="text-blue-500 dark:text-blue-400" style={{ fontFamily: "Libre Baskerville" }}>I'm Youssef</span></h1>
+        <h2 className="text-3xl font-bold text-gray-800 dark:text-gray-200 transition-all duration-300 animate-slide-in-left" style={{fontFamily: "Merriweather Sans"}}>A Computer Science Graduate with a Business Mindset</h2>
+        <p className="text-lg text-gray-600 dark:text-gray-300 transition-all duration-300 animate-slide-in-left" style={{fontFamily: "Merriweather Sans"}}>I combine technical skills with analytical thinking to drive impact. Focused on software developing, data analysis, and scalable digital solutions.</p>
 
         {/* Social Links */}
         <div className="flex flex-row gap-4 items-center mt-4 md:mt-0 py-5 transition-all duration-300 animate-slide-in-left">
-          <a href="https://www.linkedin.com/in/david-anagha " className=" text-3xl text-blue-500 dark:text-blue-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors duration-300"><FaLinkedin /></a>
-          <a href="https://www.github.com/AnaghaInowei" className=" text-3xl text-black dark:text-gray-300 hover:text-gray-700 dark:hover:text-white transition-colors duration-300"><FaGithub /></a>
-          <a href="https://www.x.com/InoweiAnagha" className=" text-3xl text-black dark:text-gray-300 hover:text-gray-700 dark:hover:text-white transition-colors duration-300"><FaXTwitter /></a>
+          <a href="https://www.linkedin.com/in/youssef-ben-osman-b1130a253/" className=" text-3xl text-blue-500 dark:text-blue-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors duration-300"><FaLinkedin /></a>
+          <a href="https://github.com/Youssef1908" className=" text-3xl text-black dark:text-gray-300 hover:text-gray-700 dark:hover:text-white transition-colors duration-300"><FaGithub /></a>
         </div>
 
         {/* Buttons */}

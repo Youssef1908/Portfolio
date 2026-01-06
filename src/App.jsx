@@ -3,8 +3,7 @@ import Navbar from './components/navbar'
 import Hero from './components/hero'
 import About from './components/About'
 import ProjectsSection from './components/Projects'
-import ServiceSection from './components/Service'
-import Contact from './components/Conatct'
+import Contact from './components/Contact'
 import Footer from  './components/Footer'
 
 function App() {
@@ -15,7 +14,6 @@ function App() {
       <Hero />
       <About />
       <ProjectsSection/>
-      <ServiceSection />
       <Contact />
       <Footer/>
     </>

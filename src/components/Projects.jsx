@@ -1,6 +1,6 @@
 import React from 'react'
-import udemelity from '../assets/udemelity.png'
-import RentDirect from '../assets/rent-direct.png'
+import Chat from '../assets/Chat.png'
+import MoodFlix from '../assets/MoodFlix.png'
 import { FaExternalLinkAlt, FaGithub} from 'react-icons/fa'
 
 
@@ -8,21 +8,21 @@ const ProjectsSection = () => {
 const projects = [
     {
         id:1,
-        title: "Udemelity Electrical Service",
-        image: udemelity,
-        description: "A website for an Electrical Service company",
-        technologies: ["tailwind css", "HTML"],
-        githubUrl: "https://github.com/AnaghaInowei/Udemelity",
-        liveUrl: "https://udemility-site.vercel.app/"
+        title: "Maintenance Contract Management Chatbot",
+        image: Chat,
+        description: "A chatbot to facilitate maintenance contract management for employees",
+        technologies: ["PhP", "JavaScript", "Python"],
+        githubUrl: "https://github.com/Youssef1908/PFE",
+        liveUrl: "https://drive.google.com/file/d/1q8Y9dyP3twu6JaY4ujvYkQjMQLeyTWZi/view"
     },
     {
         id:2,
-        title: "Rent Direct",
-        image: RentDirect,
-        description: "RentDirect is a platform that removes the need for house Agent when looking for a house",
+        title: "MoodFlix",
+        image: MoodFlix,
+        description: "MoodFlix is a mood-based movie recommendation platform that helps you find the right movie instantly, without endless scrolling.",
         technologies: ["JavaScript", "CSS", "HTML"],
-        githubUrl: "https://github.com/AnaghaInowei/Rent-Direct",
-        liveUrl: "https://rent-direct-techyjaunt.vercel.app/"
+        githubUrl: "https://github.com/Youssef1908/MoodFlix",
+        liveUrl: "https://moodflix-7lgu.onrender.com"
     }
 ];
 
@@ -32,7 +32,7 @@ const projects = [
             <div className="mb-8">
               <h2 className="text-4xl text-blue-500 dark:text-blue-400 mb-5" style={{fontFamily: "Libre Baskerville"}}>My Projects</h2>
               <p className="text-gray-600 dark:text-gray-300" style={{fontFamily: "Libre Baskerville"}}>
-                Here are some of my recent projects that showcase my skills and experience
+                Here are some of my projects that showcase my skills and experience
               </p>
             </div>
             
